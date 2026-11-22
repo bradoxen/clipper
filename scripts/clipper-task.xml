@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Windows Task Scheduler task: one clipper cycle every 15 minutes.
+  Import:  schtasks /Create /TN "GTA6 Clipper" /XML scripts\clipper-task.xml
+  If the project is not in F:\clipping, change Command and WorkingDirectory first.
+  S4U runs it hidden, whether or not you are signed in, without storing your password.
+  IgnoreNew stops a second cycle from starting while a long one (Whisper) is still running.
+-->
+<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Description>GTA 6 Auto-Clipper: runs python -m clipper run every 15 minutes. Uploads stay dry-run unless auto_upload is true and --live is added.</Description>
+  </RegistrationInfo>
+  <Triggers>
+    <TimeTrigger>
+      <StartBoundary>2026-11-23T00:00:00</StartBoundary>
+      <Enabled>true</Enabled>
+      <Repetition>
+        <Interval>PT15M</Interval>
+        <StopAtDurationEnd>false</StopAtDurationEnd>
+      </Repetition>
+    </TimeTrigger>
+  </Triggers>
+  <Principals>
+    <Principal id="Author">
+      <LogonType>S4U</LogonType>
+      <RunLevel>LeastPrivilege</RunLevel>
+    </Principal>
+  </Principals>
+  <Settings>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <RunOnlyIfNetworkAvailable>true</RunOnlyIfNetworkAvailable>
+    <ExecutionTimeLimit>PT12H</ExecutionTimeLimit>
+    <Enabled>true</Enabled>
+  </Settings>
+  <Actions Context="Author">
+    <Exec>
+      <Command>F:\clipping\.venv\Scripts\python.exe</Command>
+      <Arguments>-m clipper run</Arguments>
+      <WorkingDirectory>F:\clipping</WorkingDirectory>
+    </Exec>
+  </Actions>
+</Task>

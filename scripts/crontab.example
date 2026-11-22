@@ -1,0 +1,3 @@
+# One clipper cycle every 15 minutes (Linux or macOS). Add with: crontab -e
+# Change /home/you/clipping to where the project lives. flock skips a cycle while the last one still runs.
+*/15 * * * * cd /home/you/clipping && mkdir -p data/logs && flock -n /tmp/clipper.lock .venv/bin/python -m clipper run >> data/logs/cron.out 2>&1

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+  <title>Sample Channel</title>
+  <yt:channelId>UCPLACEHOLDER00000000001</yt:channelId>
+  <entry>
+    <id>yt:video:finishedGta</id>
+    <yt:videoId>finishedGta</yt:videoId>
+    <title>Playing GTA 6 for the First Time 🔥</title>
+    <published>2026-11-19T10:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>yt:video:stillLiveGt</id>
+    <yt:videoId>stillLiveGt</yt:videoId>
+    <title>gta6 marathon LIVE</title>
+    <published>2026-11-19T09:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>yt:video:uploadedGta</id>
+    <yt:videoId>uploadedGta</yt:videoId>
+    <title>Exploring Vice City &amp; Leonida</title>
+    <published>2026-11-18T09:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>yt:video:minecraft00</id>
+    <yt:videoId>minecraft00</yt:videoId>
+    <title>Minecraft Survival Day 7</title>
+    <published>2026-11-17T09:00:00+00:00</published>
+  </entry>
+</feed>

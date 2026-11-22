@@ -1,0 +1,8 @@
+{"replayChatItemAction":{"actions":[{"addChatItemAction":{"item":{"liveChatTextMessageRenderer":{"message":{"runs":[{"text":"hello from before the stream"}]}}}}}],"videoOffsetTimeMsec":"-5000"}}
+{"replayChatItemAction":{"actions":[{"addChatItemAction":{"item":{"liveChatTextMessageRenderer":{"message":{"runs":[{"text":"NO WAY "},{"emoji":{"emojiId":"😂","shortcuts":[":joy:"],"isCustomEmoji":false}}]}}}}}],"videoOffsetTimeMsec":"2500"}}
+{"replayChatItemAction":{"actions":[{"addChatItemAction":{"item":{"liveChatTextMessageRenderer":{"message":{"runs":[{"text":"nice "},{"emoji":{"emojiId":"UCabc/xyz","shortcuts":[":face-purple-crying:"],"isCustomEmoji":true}}]}}}}}],"videoOffsetTimeMsec":"4000"}}
+{"replayChatItemAction":{"actions":[{"addChatItemAction":{"item":{"liveChatPaidMessageRenderer":{"message":{"runs":[{"text":"paid message"}]}}}}}],"videoOffsetTimeMsec":"5000"}}
+{"replayChatItemAction":{"actions":[{"addChatItemAction":{"item":{"liveChatMembershipItemRenderer":{"headerSubtext":{"runs":[{"text":"new member"}]}}}}}],"videoOffsetTimeMsec":"6000"}}
+{"replayChatItemAction":{"actions":[{"addLiveChatTickerItemAction":{"item":{"liveChatTickerPaidMessageItemRenderer":{}}}}],"videoOffsetTimeMsec":"7000"}}
+not valid json
+{"replayChatItemAction":{"actions":[{"addChatItemAction":{"item":{"liveChatTextMessageRenderer":{"message":{"runs":[{"text":"last message"}]}}}}}],"videoOffsetTimeMsec":"9000"}}

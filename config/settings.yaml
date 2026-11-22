@@ -1,0 +1,103 @@
+title_keywords:
+  - GTA 6
+  - GTA VI
+  - GTA6
+  - Leonida
+  - Vice City
+
+# Must add up to 1.0.
+signal_weights:
+  chat_velocity: 0.22
+  chat_keywords: 0.10
+  loudness: 0.15
+  laughter: 0.20
+  heatmap: 0.15
+  facecam_reaction: 0.13
+  gameplay_action: 0.05
+
+chat_keyword_weights:
+  "CLIP IT": 3.0
+  "CLIP THAT": 3.0
+  "NO WAY": 2.0
+  "💀": 2.0
+  "OMEGALUL": 2.0
+  "😭": 1.5
+  "LMAO": 1.5
+  "KEKW": 1.5
+  "LOL": 1.0
+  "BRUH": 1.0
+  "BRO": 0.5
+  "W": 0.5
+  "L": 0.5
+  # Seen rising during chat spikes on Urdu/Hindi streams.
+  "🤣": 2.0
+  "😂": 1.5
+  "hahaha": 2.0
+  "haha": 1.5
+  "hehe": 1.0
+  "kyaa": 1.5
+  "wtf": 1.5
+  "omg": 1.5
+  "pagal": 1.0
+  "xd": 1.0
+  "gg": 0.5
+  ":face-purple-crying:": 1.0
+
+candidates:
+  top_k: 15
+  min_gap_s: 60
+  pre_s: 25
+  post_s: 8
+  # Places kept for strong facecam or gameplay moments that chat and sound missed.
+  visual_slots: 3
+  # Used only when a stream's real chat delay cannot be measured.
+  chat_delay_s: 15
+
+ai_min_score: 7
+
+# Measured viral streamer Shorts (9-29M views) run 8-34 seconds; see docs/VIRAL_SHORTS_RESEARCH.md.
+clip_length:
+  min_s: 12
+  max_s: 35
+
+upload:
+  timezone: Asia/Karachi
+  slots:
+    - "05:00"
+    - "07:30"
+    - "23:30"
+  # Only as many clips as there are slots are scheduled per day, even when this is higher.
+  max_uploads_per_day: 5
+  # videos.insert has its own "Video Uploads" quota: 1 unit per upload, 100 per day,
+  # reset at midnight Pacific Time (Google docs, checked 2026-11).
+  quota_units_per_upload: 1
+  daily_upload_limit: 100
+
+anthropic:
+  model: claude-sonnet-5-5
+
+downloads:
+  # Set to chrome, edge or firefox if YouTube starts asking to confirm you are not a bot.
+  cookies_from_browser: null
+  # YouTube and Google login only, exported once from Opera. Private and never committed.
+  cookies_file: data/secrets/youtube_cookies.txt
+
+# Optional cross-posting to TikTok, Instagram Reels and more through Postiz.
+# Needs POSTIZ_API_KEY. List channel ids with: python -m clipper postiz-channels
+postiz:
+  enabled: false
+  base_url: https://api.postiz.com/public/v1
+  channels: []
+
+transcription:
+  # "small" was too inaccurate on Urdu/Hindi speech over game audio.
+  model_size: medium
+
+# Hands-free run (python -m clipper run). Uploads stay dry-run unless this is true
+# AND the run is started with --live.
+auto_upload: false
+# Raw audio, analysis videos and raw clips of streams older than this can be removed.
+# Final renders and database rows are always kept.
+keep_days: 7
+# Cleanup only lists what it would delete until this is set to true.
+cleanup_confirmed: false

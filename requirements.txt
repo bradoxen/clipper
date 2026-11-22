@@ -1,0 +1,36 @@
+# Versions verified to resolve together on Windows for Python 3.11.
+# yt-dlp stays unpinned at the top because YouTube changes often break older releases.
+
+# Core
+typer==0.29.2
+PyYAML==6.0.3
+pydantic==2.14.3
+sqlmodel==0.0.50
+
+# Download
+yt-dlp[default]>=2026.10.26
+
+# Signals (YAMNet runs through mediapipe, listed under Editor)
+numpy==2.4.6
+scipy==1.17.1
+librosa==0.11.0
+
+# Transcription and AI judge
+faster-whisper==1.2.1
+anthropic==2.10.0
+
+# Editor (mediapipe requires the contrib build; opencv-python would conflict with it)
+opencv-contrib-python==5.1.0.95
+mediapipe==1.2.3
+
+# Dashboard API
+fastapi==0.163.2
+uvicorn==0.54.0
+
+# YouTube upload and analytics
+google-api-python-client==2.202.0
+google-auth-oauthlib==1.5.0
+
+# Tests (httpx is needed by FastAPI's TestClient)
+pytest==9.2.0
+httpx==0.28.1

@@ -1,0 +1,33 @@
+# Replace these placeholders with real streamers.
+# Set allows_clipping to true only after confirming the streamer permits clipping.
+# handle is written without the leading @.
+# facecam_crop is optional: {x: 0, y: 0, w: 480, h: 270} in source-video pixels.
+streamers:
+  - name: Placeholder Streamer One
+    channel_id: UCPLACEHOLDER00000000001
+    handle: placeholder_one
+    allows_clipping: false
+    facecam_crop: null
+    notes: Placeholder entry. Replace before use.
+
+  - name: IShowSpeed
+    channel_id: UCWsDFcIhY2DBi3GB5uykGXA
+    handle: IShowSpeed
+    allows_clipping: false
+    facecam_crop:
+      x: 0
+      y: 460
+      w: 388
+      h: 250
+    notes: Used for a private test Short. Do not post until clipping permission is confirmed.
+
+  - name: Placeholder Streamer Two
+    channel_id: UCPLACEHOLDER00000000002
+    handle: placeholder_two
+    allows_clipping: false
+    facecam_crop:
+      x: 0
+      y: 0
+      w: 480
+      h: 270
+    notes: Placeholder entry showing a fixed facecam crop. Replace before use.
