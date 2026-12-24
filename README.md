@@ -1,6 +1,6 @@
 # GTA 6 Auto-Clipper
 
-Private tool that turns GTA 6 livestream recordings from approved YouTube streamers into vertical Shorts. A person reviews every clip before it is scheduled for upload.
+Public tool that turns GTA 6 livestream recordings from approved YouTube streamers into vertical Shorts. A person reviews every clip before it is scheduled for upload.
 
 The build plan is in [docs/BUILD_PROMPTS.md](docs/BUILD_PROMPTS.md). Project rules are in [CLAUDE.md](CLAUDE.md).
 
